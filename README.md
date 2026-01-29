@@ -1,0 +1,2 @@
+# ProjectSpecificEnvironmentVariableProvider
+application to Project-specific Environment Variables in dotnet
